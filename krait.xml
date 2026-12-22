@@ -46,8 +46,7 @@
   <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" remote="pdmp" groups="pdk" />
   <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="pdmp" groups="pdk" />
 
-  <!-- Apps: the camera, and the T-DMB TV and radio -->
-  <project path="packages/apps/Aperture" name="android_packages_apps_Aperture" remote="pdmp" />
+  <!-- Apps: the T-DMB TV and radio -->
   <project path="packages/apps/Dmb" name="android_packages_apps_Dmb" remote="pdmp" />
 
   <!-- Qualcomm -->
