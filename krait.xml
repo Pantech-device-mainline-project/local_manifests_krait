@@ -48,8 +48,10 @@
   <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" remote="pdmp" groups="pdk" />
   <project path="system/memory/lmkd" name="android_system_memory_lmkd" remote="pdmp" groups="pdk" />
 
-  <!-- Apps: the T-DMB TV and radio -->
+  <!-- Apps: the T-DMB TV and radio, NFC fixes for the PN547 -->
+  <remove-project name="LineageOS/android_packages_apps_Nfc" />
   <project path="packages/apps/Dmb" name="android_packages_apps_Dmb" remote="pdmp" />
+  <project path="packages/apps/Nfc" name="android_packages_apps_Nfc" remote="pdmp" groups="apps_nfc,pdk-fs" />
 
   <!-- Qualcomm -->
   <remove-project name="LineageOS/android_device_qcom_sepolicy" path="device/qcom/sepolicy-legacy-um" />
