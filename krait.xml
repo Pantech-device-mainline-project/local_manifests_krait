@@ -28,7 +28,9 @@
 
   <!-- Connectivity -->
   <remove-project name="LineageOS/android_system_connectivity_wificond" />
+  <remove-project name="LineageOS/android_system_nfc" />
   <project path="system/connectivity/wificond" name="android_system_connectivity_wificond" remote="pdmp" groups="pdk" />
+  <project path="system/nfc" name="android_system_nfc" remote="pdmp" groups="pdk" />
 
   <!-- Graphics: Mesa with the Adreno 3xx (Krait) work, minigbm for the MSM GPU -->
   <remove-project name="platform/external/drm_hwcomposer" />
