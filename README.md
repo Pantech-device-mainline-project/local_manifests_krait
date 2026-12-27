@@ -6,6 +6,7 @@ Devices:
 - EF59 (VEGA Secret Note, IM-A890S/K/L), MSM8974
 - EF60 (VEGA Secret Up, IM-A900S/K/L), MSM8974
 - EF63 (VEGA IRON 2, IM-A910S/K/L), MSM8974
+- EF65 (VEGA Pop-up Note, IM-A920S), MSM8974, not tested on a phone yet
 
 Branches:
 
