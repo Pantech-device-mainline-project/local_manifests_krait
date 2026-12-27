@@ -4,12 +4,14 @@
           fetch="https://github.com/Pantech-device-mainline-project"
           revision="refs/heads/lineage-19.1" />
 
-  <!-- Devices: MSM8974 (EF59, EF60, EF63) -->
+  <!-- Devices: MSM8974 (EF56, EF59, EF60, EF63) -->
+  <project path="device/pantech/ef56" name="android_device_pantech_ef56" remote="pdmp" />
   <project path="device/pantech/ef59" name="android_device_pantech_ef59" remote="pdmp" />
   <project path="device/pantech/ef60" name="android_device_pantech_ef60" remote="pdmp" />
   <project path="device/pantech/ef63" name="android_device_pantech_ef63" remote="pdmp" />
   <project path="device/pantech/msm8974-common" name="android_device_pantech_msm8974-common" remote="pdmp" />
   <project path="kernel/pantech/msm8974" name="android_kernel_pantech_msm8974" remote="pdmp" revision="refs/heads/master" />
+  <project path="vendor/pantech/ef56" name="android_vendor_pantech_ef56" remote="pdmp" />
   <project path="vendor/pantech/ef59" name="android_vendor_pantech_ef59" remote="pdmp" />
   <project path="vendor/pantech/ef60" name="android_vendor_pantech_ef60" remote="pdmp" />
   <project path="vendor/pantech/ef63" name="android_vendor_pantech_ef63" remote="pdmp" />
